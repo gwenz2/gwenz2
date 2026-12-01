@@ -15,17 +15,17 @@
   <rect x="26" y="66" width="368" height="10" rx="5" fill="#F1F1F1" />
   <g clip-path="url(#bar)">
     <clipPath id="bar"><rect x="26" y="66" width="368" height="10" rx="5" /></clipPath>
-    <rect x="26.00" y="66" width="0" height="10" fill="#3572A5"><animate attributeName="width" to="171.69" dur="1s" begin="0.00s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
-    <rect x="197.69" y="66" width="0" height="10" fill="#E34C26"><animate attributeName="width" to="84.89" dur="1s" begin="0.08s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
-    <rect x="282.57" y="66" width="0" height="10" fill="#8A6A2F"><animate attributeName="width" to="73.83" dur="1s" begin="0.16s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
-    <rect x="356.40" y="66" width="0" height="10" fill="#563D7C"><animate attributeName="width" to="23.81" dur="1s" begin="0.24s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
-    <rect x="380.21" y="66" width="0" height="10" fill="#F1E05A"><animate attributeName="width" to="13.69" dur="1s" begin="0.32s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
+    <rect x="26.00" y="66" width="0" height="10" fill="#3572A5"><animate attributeName="width" to="170.93" dur="1s" begin="0.00s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
+    <rect x="196.93" y="66" width="0" height="10" fill="#E34C26"><animate attributeName="width" to="86.14" dur="1s" begin="0.08s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
+    <rect x="283.07" y="66" width="0" height="10" fill="#8A6A2F"><animate attributeName="width" to="73.50" dur="1s" begin="0.16s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
+    <rect x="356.56" y="66" width="0" height="10" fill="#563D7C"><animate attributeName="width" to="23.71" dur="1s" begin="0.24s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
+    <rect x="380.27" y="66" width="0" height="10" fill="#F1E05A"><animate attributeName="width" to="13.63" dur="1s" begin="0.32s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
     <rect x="393.90" y="66" width="0" height="10" fill="#7A7A7A"><animate attributeName="width" to="0.10" dur="1s" begin="0.40s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" /></rect>
   </g>
-  <g class="fade" style="animation-delay:0.00s"><circle cx="31" cy="100" r="5" fill="#3572A5" /><text x="43" y="104" font-size="12" fill="#353535">Python 46.65%</text></g>
-  <g class="fade" style="animation-delay:0.08s"><circle cx="223" cy="100" r="5" fill="#E34C26" /><text x="235" y="104" font-size="12" fill="#353535">HTML 23.07%</text></g>
-  <g class="fade" style="animation-delay:0.16s"><circle cx="31" cy="124" r="5" fill="#8A6A2F" /><text x="43" y="128" font-size="12" fill="#353535">Kotlin 20.06%</text></g>
-  <g class="fade" style="animation-delay:0.24s"><circle cx="223" cy="124" r="5" fill="#563D7C" /><text x="235" y="128" font-size="12" fill="#353535">CSS 6.47%</text></g>
-  <g class="fade" style="animation-delay:0.32s"><circle cx="31" cy="148" r="5" fill="#F1E05A" /><text x="43" y="152" font-size="12" fill="#353535">JavaScript 3.72%</text></g>
+  <g class="fade" style="animation-delay:0.00s"><circle cx="31" cy="100" r="5" fill="#3572A5" /><text x="43" y="104" font-size="12" fill="#353535">Python 46.45%</text></g>
+  <g class="fade" style="animation-delay:0.08s"><circle cx="223" cy="100" r="5" fill="#E34C26" /><text x="235" y="104" font-size="12" fill="#353535">HTML 23.41%</text></g>
+  <g class="fade" style="animation-delay:0.16s"><circle cx="31" cy="124" r="5" fill="#8A6A2F" /><text x="43" y="128" font-size="12" fill="#353535">Kotlin 19.97%</text></g>
+  <g class="fade" style="animation-delay:0.24s"><circle cx="223" cy="124" r="5" fill="#563D7C" /><text x="235" y="128" font-size="12" fill="#353535">CSS 6.44%</text></g>
+  <g class="fade" style="animation-delay:0.32s"><circle cx="31" cy="148" r="5" fill="#F1E05A" /><text x="43" y="152" font-size="12" fill="#353535">JavaScript 3.70%</text></g>
   <g class="fade" style="animation-delay:0.40s"><circle cx="223" cy="148" r="5" fill="#7A7A7A" /><text x="235" y="152" font-size="12" fill="#353535">Batchfile 0.03%</text></g>
 </svg>
